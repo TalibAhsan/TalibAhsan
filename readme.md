@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Md Talib Ahsan
+# Hi there , I'm Md Talib Ahsan
 
 Full-Stack Developer focused on building scalable web applications, REST APIs
 ---
@@ -11,9 +11,9 @@ Full-Stack Developer focused on building scalable web applications, REST APIs
 ---
 
 
-# 🛠️ Technical Skills
 
-## 🛠️ Skills
+
+## Tech-Stack
 
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -26,7 +26,6 @@ Full-Stack Developer focused on building scalable web applications, REST APIs
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-003B57?style=flat-square&logo=database&logoColor=white)
 ![Drizzle ORM](https://img.shields.io/badge/-Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-![Pinecone](https://img.shields.io/badge/-Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![REST API](https://img.shields.io/badge/-REST%20API-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
@@ -35,10 +34,9 @@ Full-Stack Developer focused on building scalable web applications, REST APIs
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ## 📌 Featured Work
-- **Project Management:** A full-stack project management application with a REST API and a responsive web interface. It supports user authentication, project and team management, tasks, subtasks, notes, file attachments, and role-based access control using Node.js, Express, MongoDB, and JWT.
+- [**Project Management**](https://github.com/TalibAhsan/Project-Management): A full-stack project management application featuring user authentication, project collaboration, task and subtask management, notes, file attachments, and role-based access control through a RESTful API.
 
-- **URL Shortener:** A modern URL shortening application with a REST API and a responsive web interface. Built with Node.js, Express, PostgreSQL, Drizzle ORM, JWT authentication, and vanilla HTML, CSS, and JavaScript. It supports custom short URLs, analytics, and secure user authentication.
- 
+- [**URL Shortener**](https://github.com/TalibAhsan/URL_Shortner): A modern URL shortening application with secure authentication, custom short links, analytics, and a responsive web interface built with Node.js, Express, PostgreSQL, Drizzle ORM, and JWT.
 
 
 
