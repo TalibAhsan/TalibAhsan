@@ -1,15 +1,13 @@
 # Hi there 👋, I'm Md Talib Ahsan
 
-A passionate <strong>Flutter Developer</strong> currently pursuing my B.Tech at <strong>Haldia Institute of Technology, Haldia</strong>.
-I love building efficient, user-friendly applications.
-
+Full-Stack Developer focused on building scalable web applications, REST APIs
 ---
 
 ## 📱 Socials
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/md-talib-ahsan-70b90827b/)
-[![X](https://img.shields.io/badge/Twitter-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/84It277059)
+[![X](https://img.shields.io/badge/Twitter-000000?style=for-the-badge\&logo=x\&logoColor=white)](https://x.com/@talib_dev)
 
 ---
 
@@ -18,7 +16,7 @@ I love building efficient, user-friendly applications.
 
 ## 🛠️ Skills  
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript) ![SQL](https://img.shields.io/badge/-SQL-003B57?style=flat-square&logo=database&logoColor=white) 
+ ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript) ![SQL](https://img.shields.io/badge/-SQL-003B57?style=flat-square&logo=database&logoColor=white) 
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
