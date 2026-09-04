@@ -1,6 +1,6 @@
 # Hi there , I'm Md Talib Ahsan
 
-Full-Stack Developer focused on building scalable web applications, REST APIs
+Full-Stack Developer focused on building scalable AI powered Web Applications
 ---
 
 
